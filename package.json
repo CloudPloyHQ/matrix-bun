@@ -1,0 +1,7 @@
+{
+  "name": "matrix-bun",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "start": "bun run index.ts" },
+  "dependencies": { "zod": "^4.1.12" }
+}
